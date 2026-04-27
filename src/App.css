@@ -230,6 +230,7 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  width: 100%;
 }
 .address {
   max-width: 150px;
@@ -243,18 +244,21 @@ a:hover {
   display: flex;
   flex-direction: column;
   gap: 32px;
+  width: 100%;
 }
 .inputs {
   display: flex;
   flex-direction: column;
   gap: 16px;
+  width: 100%;
 }
 .form-error {
   color: #d12f2f;
   font-size: 10px;
 }
 .input {
-  width: 320px;
+  box-sizing: border-box;
+  width: 100%;
   height: 48px;
   border: none;
   border-radius: 8px;
@@ -269,7 +273,8 @@ a:hover {
   color: var(--heading-color);
 }
 .message-input {
-  width: 320px;
+  box-sizing: border-box;
+  width: 100%;
   height: 144px;
   border: none;
   border-radius: 8px;
@@ -286,6 +291,8 @@ a:hover {
 }
 
 .submit {
+  box-sizing: border-box;
+  width: 100%;
   background-color: var(--accent-color);
   font-weight: bold;
   border: none;
@@ -543,6 +550,7 @@ a:hover {
     display: flex;
     flex-direction: row;
     gap: 200px;
+    width: auto;
   }
   .address {
     max-width: 150px;
@@ -555,6 +563,7 @@ a:hover {
   .form {
     flex-direction: column;
     gap: 32px;
+    width: auto;
   }
   .form-error {
     font-size: 12px;
@@ -566,6 +575,9 @@ a:hover {
 
   .message-input {
     width: 410px;
+  }
+  .submit {
+    width: auto;
   }
 
   .submit:hover {
